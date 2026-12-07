@@ -37,7 +37,7 @@ Cost: one generation call makes 2 tracks (~10 minutes of music). In my first run
 
 ## Status
 
-v0.1.1 · I've used it for one day so far. Timebox: until 2026-12-21; the signal I'm watching is whether I still use it 4 out of 5 workdays.
+v0.1.2 · I've used it for one day so far. Timebox: until 2026-12-21; the signal I'm watching is whether I still use it 4 out of 5 workdays.
 
 Untested so far: the Free-plan path (default model, no advanced controls), the first-run taste-profile onboarding, and a fresh install by someone other than me. If any of these breaks for you, please open an issue.
 

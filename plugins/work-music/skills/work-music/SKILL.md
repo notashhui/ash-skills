@@ -1,6 +1,6 @@
 ---
 name: work-music
-description: Use when the user is about to start working and wants fresh instrumental work music generated with their own Suno account — they name a kind of work (repetitive / deep thinking / decision-making) and a duration, e.g. "work music, deep focus, 90 minutes", "/work-music repetitive 1h", "开工，深度思考 90 分钟". Builds Suno prompts from the user's taste profile, reports the credit cost, and only after the user confirms generates tracks through the official Suno MCP into a private "Today's work music" playlist. Also use for "set up my work-music taste profile".
+description: Use when the user is about to start working and wants fresh instrumental work music generated with their own Suno account — they name a kind of work (repetitive / deep thinking / decision-making) and a duration, e.g. "work music, deep focus, 90 minutes", "/work-music:work-music repetitive 1h", "开工，深度思考 90 分钟". Builds Suno prompts from the user's taste profile, reports the credit cost, and only after the user confirms generates tracks through the official Suno MCP into a private "Today's work music" playlist. Also use for "set up my work-music taste profile".
 ---
 
 # work-music — today's work playlist, generated from your taste

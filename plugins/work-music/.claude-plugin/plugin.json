@@ -1,12 +1,18 @@
 {
   "name": "work-music",
   "description": "Generate today's instrumental work playlist from your music taste and the kind of work you're about to do (official Suno MCP, your own Suno account).",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "Ash"
   },
   "license": "MIT",
   "repository": "https://github.com/notashhui/ash-skills",
-  "keywords": ["suno", "music", "work", "playlist", "mcp"],
+  "keywords": [
+    "suno",
+    "music",
+    "work",
+    "playlist",
+    "mcp"
+  ],
   "privacyPolicyUrl": "https://suno.com/privacy"
 }

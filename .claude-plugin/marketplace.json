@@ -8,7 +8,7 @@
     {
       "name": "work-music",
       "source": "./plugins/work-music",
-      "description": "Tell it what kind of work you're about to do; it generates today's instrumental playlist in your taste via the official Suno MCP."
+      "description": "Generate today's instrumental work playlist from your music taste and the kind of work you're about to do (official Suno MCP, your own Suno account)."
     }
   ]
 }
