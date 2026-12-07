@@ -1,4 +1,4 @@
-# Taste profile (EXAMPLE — not anyone's real profile)
+# Taste profile (EXAMPLE — loosely based on my own taste, with no names)
 
 > This shows what onboarding produces. Yours is written to `~/.claude/work-music/taste-profile.md`
 > the first time you run `/work-music:work-music`, from music you name. You can also copy

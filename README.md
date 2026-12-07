@@ -51,8 +51,8 @@ The graveyard is public too: see [GRAVEYARD.md](GRAVEYARD.md).
 
 The tools are the props; the story is the point. I post how each one gets made — the idea, the build, what happened after a week of using it:
 
-- X: `<@handle>`
-- Instagram: `<@handle>`
+- X: [@Ash2Hui](https://x.com/Ash2Hui)
+- Instagram: [@ashhuibali](https://instagram.com/ashhuibali)
 
 ---
 
@@ -83,8 +83,8 @@ The tools are the props; the story is the point. I post how each one gets made �
 
 工具是道具，故事才是重点。每个工具怎么来的——点子、开发、用了一周之后——都发在：
 
-- X：`<@handle>`
-- Instagram：`<@handle>`
+- X：[@Ash2Hui](https://x.com/Ash2Hui)
+- Instagram：[@ashhuibali](https://instagram.com/ashhuibali)
 
 ---
 

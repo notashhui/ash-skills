@@ -31,11 +31,15 @@ Then in a Claude Code session: run `/mcp`, choose the Suno server, sign in with 
 
 It uses Suno's **official MCP server** (`https://api.suno.com/mcp`). No API keys, no cookies, no third-party wrappers.
 
+Suno MCP is in beta. My own account signed in without any early-access step, but I can't promise yours will; if sign-in asks for access, check [suno.com/mcp](https://suno.com/mcp).
+
 Cost: one generation call makes 2 tracks (~10 minutes of music). In my first run on a Pro plan, a 30-minute batch was 3 calls and 30 credits. Your plan may differ, which is why it always asks first.
 
 ## Status
 
-v0.1.0 · I've used it for one day so far.
+v0.1.0 · I've used it for one day so far. Timebox: until 2026-12-21; the signal I'm watching is whether I still use it 4 out of 5 workdays.
+
+Untested so far: the Free-plan path (default model, no advanced controls), the first-run taste-profile onboarding, and a fresh install by someone other than me. If any of these breaks for you, please open an issue.
 
 Not in v0.1 on purpose: learning from skips and likes, generating tomorrow's playlist the night before, Apple Music, a web app.
 
