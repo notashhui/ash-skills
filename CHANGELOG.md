@@ -1,2 +1,3 @@
 # Changelog
 
+- 2026-12-07 work-music v0.1.0 — say your kind of work, get today's instrumental playlist in your taste (official Suno MCP)
