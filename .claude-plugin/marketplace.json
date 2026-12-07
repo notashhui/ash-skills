@@ -1,0 +1,14 @@
+{
+  "name": "ash-skills",
+  "description": "Small, playful AI tools made by an ADHD builder living in Bali.",
+  "owner": {
+    "name": "Ash"
+  },
+  "plugins": [
+    {
+      "name": "work-music",
+      "source": "./plugins/work-music",
+      "description": "Tell it what kind of work you're about to do; it generates today's instrumental playlist in your taste via the official Suno MCP."
+    }
+  ]
+}
