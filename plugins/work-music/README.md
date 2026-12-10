@@ -67,9 +67,9 @@ Cost: one generation call makes 2 tracks (~10 minutes of music). On my Pro plan,
 
 ## Status
 
-v0.2.0 · I've used it on two days so far, with my personal version of this skill (same steps, my own taste profile). Timebox: until 2026-12-21; the signal I'm watching is whether I still use it 4 out of 5 workdays.
+v0.2.1 · I've used it on two days so far, with my personal version of this skill (same steps, my own taste profile). Timebox: until 2026-12-21; the signal I'm watching is whether I still use it 4 out of 5 workdays.
 
-Untested so far: the Free-plan path (default model, no advanced controls), the full first-run taste setup (reading favorites from Apple Music works on my Mac, macOS 27 with 55 songs; turning them into a profile with this version hasn't been run yet), and a fresh install by someone other than me. If any of these breaks for you, please open an issue.
+Untested so far: the Free-plan path (default model, no advanced controls), the first-run taste setup in a fresh install (I walked through the steps once with my own 55 Apple Music favorites and got a usable profile, but haven't generated music from it yet), and a fresh install by someone other than me. If any of these breaks for you, please open an issue.
 
 Not included on purpose: learning from skips and likes, generating tomorrow's playlist the night before, adding the generated music to Apple Music, a web app.
 

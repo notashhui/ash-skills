@@ -74,6 +74,9 @@ For each call, pick a variant (rotate through the work type's pool so the day do
 `title` = `Work music MMDD · <type> · <variant><n>` (localize if the user writes in another language).
 
 **Banned-words check:** before showing anything, scan `style`, `negative_style` and `title` against the profile's banned-words list and against any other real artist / song / album name. Replace with descriptions. Never write "in the style of".
+- Match whole words or phrases, not parts of words.
+- Some titles and names are also ordinary words (an album called "Sentimental", a song called "Daydream"). If the word is used in its ordinary meaning, as in `avoid: sentimental`, keep it. Replace it only when it points to the song, album or artist. When unsure, use a synonym.
+- Distinctive names (people, bands, unusual titles) are always replaced.
 
 ## 4. Report cost, wait for a clear yes (mandatory)
 

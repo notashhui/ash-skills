@@ -1,7 +1,7 @@
 {
   "name": "work-music",
   "description": "Generate today's instrumental work playlist from your music taste and the kind of work you're about to do (official Suno MCP, your own Suno account).",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": {
     "name": "Ash"
   },
