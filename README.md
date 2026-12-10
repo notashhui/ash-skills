@@ -14,7 +14,7 @@ Each tool here started as a problem I had myself. Most are tiny. Some will die. 
 
 | Tool | What it does | Status |
 |---|---|---|
-| [work-music](plugins/work-music) | Give it your liked songs once so it learns your taste. Then, each time you start work, it asks three questions (what kind of work, how long, OK to generate?) and makes today's instrumental playlist with your Suno account. | v0.1 · just released |
+| [work-music](plugins/work-music) | It learns your taste once from your favorite songs (on a Mac it can read them straight from Apple Music). Then, each time you start work, it asks three questions (what kind of work, how long, OK to generate?) and makes today's instrumental playlist with your Suno account. | v0.2 · new |
 | [shot-i-didnt-take](plugins/shot-i-didnt-take) | Describe a photo you saw but couldn't take (hands on the handlebars). It asks questions, fills a scene card, and rebuilds the picture from your memory, revising until it matches. | v0.1 · new, tested on one scene |
 | idea-keeper | Capture ideas by voice. Each idea gets a timebox and a signal. When time's up: promote it, or let it go. | planned, not built yet |
 
@@ -69,7 +69,7 @@ The tools are the props; the story is the point. I post how each one gets made �
 
 | 工具 | 做什么 | 状态 |
 |---|---|---|
-| [work-music](plugins/work-music) | 先给它你的红心歌单，它整理出你的品味。之后每次开工问三个问题（做哪类工作、多久、要不要生成），用你自己的 Suno 账号生成今天的纯器乐歌单。 | v0.1 · 刚发布 |
+| [work-music](plugins/work-music) | 先从你的红心歌单整理出你的品味（Mac 上可以直接读 Apple Music 的喜爱歌曲）。之后每次开工问三个问题（做哪类工作、多久、要不要生成），用你自己的 Suno 账号生成今天的纯器乐歌单。 | v0.2 · 刚做好 |
 | [shot-i-didnt-take](plugins/shot-i-didnt-take) | 口述一个看见了却没拍下来的画面（手在车把上）。它追问、填场景卡，按你的记忆复原成图，改到对为止。 | v0.1 · 刚做好，只测过一个场景 |
 | idea-keeper | 语音记点子；每个点子有时间框和一个信号；到期了，升级或放手。 | 计划中，还没做 |
 

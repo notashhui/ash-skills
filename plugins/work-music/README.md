@@ -10,11 +10,15 @@ I need music while I work, and recommendation feeds keep getting it wrong for wh
 
 ### Once: it learns your taste
 
-The first time you run it, it asks for your liked songs. Paste the list, send a screenshot, or just name 3 to 8 songs you love. It also asks what you never want to hear while working.
+The first time you run it on a Mac, it asks if it can read your favorite songs from the Apple Music app. Say yes and it gets the list by itself. It only reads; it changes nothing in your library.
+
+Not on a Mac, or using Spotify or something else? Paste your liked songs, send a screenshot, or just name 3 to 8 songs you love.
+
+Then it sorts the songs into a few styles and asks which ones you'd want while working, and what you never want to hear.
 
 From that it writes a taste profile: which instruments, how fast, how busy, how warm. You read it and fix anything that's wrong. The profile is a plain text file on your computer (`~/.claude/work-music/taste-profile.md`), and [here's an example](skills/work-music/taste-profile.example.md).
 
-It works from the titles and artists you give it. It doesn't log in to Spotify or Apple Music, and it doesn't listen to the songs.
+It works from titles, artists, albums and genres. It doesn't listen to the songs, and it never asks for your Apple Music or Spotify login.
 
 ### Every time you start work: three questions
 
@@ -63,17 +67,17 @@ Cost: one generation call makes 2 tracks (~10 minutes of music). On my Pro plan,
 
 ## Status
 
-v0.1.3 · I've used it on two days so far, with my personal version of this skill (same steps, my own taste profile). Timebox: until 2026-12-21; the signal I'm watching is whether I still use it 4 out of 5 workdays.
+v0.2.0 · I've used it on two days so far, with my personal version of this skill (same steps, my own taste profile). Timebox: until 2026-12-21; the signal I'm watching is whether I still use it 4 out of 5 workdays.
 
-Untested so far: the Free-plan path (default model, no advanced controls), the first-run taste setup (including pasting a liked-songs list or screenshot), and a fresh install by someone other than me. If any of these breaks for you, please open an issue.
+Untested so far: the Free-plan path (default model, no advanced controls), the full first-run taste setup (reading favorites from Apple Music works on my Mac, macOS 27 with 55 songs; turning them into a profile with this version hasn't been run yet), and a fresh install by someone other than me. If any of these breaks for you, please open an issue.
 
-Not in v0.1 on purpose: learning from skips and likes, generating tomorrow's playlist the night before, Apple Music, a web app.
+Not included on purpose: learning from skips and likes, generating tomorrow's playlist the night before, adding the generated music to Apple Music, a web app.
 
 Music made on Suno's Free plan is for personal, non-commercial use under [Suno's terms](https://suno.com/terms).
 
 ## Privacy
 
-This plugin collects nothing and runs no server of its own. Your taste profile stays on your machine. Generation requests go to Suno under your own account; see [Suno's privacy policy](https://suno.com/privacy).
+This plugin collects nothing and runs no server of its own. Your taste profile is saved on your machine. If you let it read your Apple Music favorites, the song titles, artists, albums and genres become part of your Claude conversation, like anything else you type there. They are not sent to Suno. Generation requests go to Suno under your own account; see [Suno's privacy policy](https://suno.com/privacy).
 
 Independent project, not affiliated with Suno or Anthropic.
 
