@@ -8,15 +8,41 @@ I need music while I work, and recommendation feeds keep getting it wrong for wh
 
 ## What it does
 
-- You say the kind of work (repetitive / deep thinking / decisions) and how long.
-- It writes Suno prompts from **your** taste profile. Real artist and song names are turned into style descriptions and never sent to Suno.
-- It shows how many credits the batch will cost and **waits for your yes**.
-- It generates instrumental tracks with your own Suno account and puts them in a private Suno playlist for today.
-- It checks your credits again and tells you what was actually spent.
+### Once: it learns your taste
 
-The first time, it asks about music you love and writes your profile to `~/.claude/work-music/taste-profile.md` (an example is in `skills/work-music/taste-profile.example.md`).
+The first time you run it, it asks for your liked songs. Paste the list, send a screenshot, or just name 3 to 8 songs you love. It also asks what you never want to hear while working.
 
-The work type → music mapping is a personal preference setting, not science. Tune it by copying `skills/work-music/work-types.md` to `~/.claude/work-music/work-types.md`.
+From that it writes a taste profile: which instruments, how fast, how busy, how warm. You read it and fix anything that's wrong. The profile is a plain text file on your computer (`~/.claude/work-music/taste-profile.md`), and [here's an example](skills/work-music/taste-profile.example.md).
+
+It works from the titles and artists you give it. It doesn't log in to Spotify or Apple Music, and it doesn't listen to the songs.
+
+### Every time you start work: three questions
+
+1. **What kind of work?** Repetitive, deep thinking, or decisions.
+2. **How long?** In minutes.
+3. **Generate?** It shows the music it plans to make and what that will cost in Suno credits. Nothing is generated until you say yes.
+
+Then it makes the tracks with your own Suno account and puts them in a private Suno playlist for today. All instrumental.
+
+### What a real run looked like
+
+My session on December 10, 2026, shortened and translated from Chinese:
+
+```text
+Me:     make today's work music
+Claude: What kind of work?         → deep thinking
+Claude: How long?                  → 60 minutes
+Claude: 12 tracks, about 60 credits:
+        slow piano trio / minimal piano and strings / quiet Nordic-style jazz
+        Generate?                  → yes
+Claude: Here's your playlist. 12 tracks, 58 minutes, 60 credits spent.
+```
+
+### Good to know
+
+- Artist and song names stay in your profile. Suno only gets style descriptions like "slow piano trio, soft upright bass".
+- It makes up to about 60 minutes of new music per run. For longer sessions, loop the playlist.
+- Which music goes with which work is my personal preference, not science. To change it, copy `skills/work-music/work-types.md` to `~/.claude/work-music/work-types.md` and edit it.
 
 ## Setup
 
@@ -33,13 +59,13 @@ It uses Suno's **official MCP server** (`https://api.suno.com/mcp`). No API keys
 
 Suno MCP is in beta. My own account signed in without any early-access step, but I can't promise yours will; if sign-in asks for access, check [suno.com/mcp](https://suno.com/mcp).
 
-Cost: one generation call makes 2 tracks (~10 minutes of music). In my first run on a Pro plan, a 30-minute batch was 3 calls and 30 credits. Your plan may differ, which is why it always asks first.
+Cost: one generation call makes 2 tracks (~10 minutes of music). On my Pro plan, a 30-minute batch cost 30 credits and a 60-minute batch cost 60. Your plan may differ, which is why it always asks first.
 
 ## Status
 
-v0.1.2 · I've used it for one day so far. Timebox: until 2026-12-21; the signal I'm watching is whether I still use it 4 out of 5 workdays.
+v0.1.3 · I've used it on two days so far, with my personal version of this skill (same steps, my own taste profile). Timebox: until 2026-12-21; the signal I'm watching is whether I still use it 4 out of 5 workdays.
 
-Untested so far: the Free-plan path (default model, no advanced controls), the first-run taste-profile onboarding, and a fresh install by someone other than me. If any of these breaks for you, please open an issue.
+Untested so far: the Free-plan path (default model, no advanced controls), the first-run taste setup (including pasting a liked-songs list or screenshot), and a fresh install by someone other than me. If any of these breaks for you, please open an issue.
 
 Not in v0.1 on purpose: learning from skips and likes, generating tomorrow's playlist the night before, Apple Music, a web app.
 

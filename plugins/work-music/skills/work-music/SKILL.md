@@ -28,8 +28,8 @@ User data (survives updates) in `~/.claude/work-music/`:
 
 Goal: turn what the user loves into *style descriptions* Suno can use. Keep it to one short round of questions:
 
-1. Ask for 3–8 songs, albums or artists they genuinely like to work to (or just like), and 1–3 things they never want while working.
-2. For each, work out the musical mechanism — instrumentation, tempo feel, density, harmony, texture, recording feel. Do not guess at facts you are unsure of; ask, or describe only what the user told you.
+1. Ask for their liked-songs playlist: pasted as text or sent as a screenshot. If they don't have one handy, 3–8 songs, albums or artists they love is enough. Also ask for 1–3 things they never want while working. Do not log in to or scrape a streaming account; if they send only a link, ask for the list or a screenshot instead.
+2. For a long list, group it into 3–8 recurring styles and use one table row per group; mention outliers instead of averaging them in. For each song or group, work out the musical mechanism — instrumentation, tempo feel, density, harmony, texture, recording feel. Do not guess at facts you are unsure of; ask, or describe only what the user told you.
 3. Write `~/.claude/work-music/taste-profile.md` following `taste-profile.template.md`:
    - a one-line summary,
    - a table: what they named → English style description,
@@ -41,6 +41,8 @@ Goal: turn what the user loves into *style descriptions* Suno can use. Keep it t
 **Real names never go into a Suno prompt** (Suno does not allow imitating real artists). They live only in the profile's left column and banned-words list.
 
 ## 1. Inputs
+
+Every run comes down to three questions: what kind of work, how long, and (after the cost report in step 4) "Generate?". Skip the first two if the user already answered them; never skip the third.
 
 - Work type: `repetitive`, `deep`, or `decision` (see `work-types.md`). Map the user's words to the closest one and say which you picked; ask only if you truly can't tell.
 - Duration in minutes. Ask if missing.
