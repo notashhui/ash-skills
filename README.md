@@ -15,6 +15,7 @@ Each tool here started as a problem I had myself. Most are tiny. Some will die. 
 | Tool | What it does | Status |
 |---|---|---|
 | [work-music](plugins/work-music) | Say what kind of work you're starting (repetitive / deep thinking / decisions). It writes Suno prompts from *your* music taste and generates today's instrumental playlist. | v0.1 · just released |
+| [shot-i-didnt-take](plugins/shot-i-didnt-take) | Describe a photo you saw but couldn't take (hands on the handlebars). It asks questions, fills a scene card, and rebuilds the picture from your memory, revising until it matches. | v0.1 · new, tested on one scene |
 | idea-keeper | Capture ideas by voice. Each idea gets a timebox and a signal. When time's up: promote it, or let it go. | planned, not built yet |
 
 More coming — some for ADHD brains, some about Bali.
@@ -69,6 +70,7 @@ The tools are the props; the story is the point. I post how each one gets made �
 | 工具 | 做什么 | 状态 |
 |---|---|---|
 | [work-music](plugins/work-music) | 开工前说一句工作类型（重复性 / 深度思考 / 决策），它按**你的**音乐品味写 Suno 提示词，生成今天的纯器乐曲库。 | v0.1 · 刚发布 |
+| [shot-i-didnt-take](plugins/shot-i-didnt-take) | 口述一个看见了却没拍下来的画面（手在车把上）。它追问、填场景卡，按你的记忆复原成图，改到对为止。 | v0.1 · 刚做好，只测过一个场景 |
 | idea-keeper | 语音记点子；每个点子有时间框和一个信号；到期了，升级或放手。 | 计划中，还没做 |
 
 ### 方法

@@ -1,0 +1,18 @@
+{
+  "name": "shot-i-didnt-take",
+  "description": "Describe a photo you saw but couldn't take. It asks you questions, builds a scene card, and rebuilds the image from your memory (Gemini or OpenAI via Codex), revising until it matches.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ash"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/notashhui/ash-skills",
+  "keywords": [
+    "image",
+    "memory",
+    "photo",
+    "gemini",
+    "nano-banana",
+    "codex"
+  ]
+}

@@ -9,6 +9,11 @@
       "name": "work-music",
       "source": "./plugins/work-music",
       "description": "Generate today's instrumental work playlist from your music taste and the kind of work you're about to do (official Suno MCP, your own Suno account)."
+    },
+    {
+      "name": "shot-i-didnt-take",
+      "source": "./plugins/shot-i-didnt-take",
+      "description": "Describe a photo you saw but couldn't take. It asks you questions, builds a scene card, and rebuilds the image from your memory (Gemini or OpenAI via Codex), revising until it matches."
     }
   ]
 }
